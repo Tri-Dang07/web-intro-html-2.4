@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Học Lập Trình Web Cơ Bản</title>
+  
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+    .container {
+      max-width: 800px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #0076a3;
+    }
+    .highlight {
+      background-color: #e7f5ff;
+      border-left: 4px solid #0076a3;
+      padding: 10px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Chào mừng bạn đến với thế giới HTML!</h1>
+    </header>
+
+    <main>
+      <section>
+        <p>
+          Việc thiết lập thuộc tính <strong>meta charset="UTF-8"</strong> là cực kỳ quan trọng 
+          khi thiết kế trang web. Nó giúp trình duyệt hiểu và hiển thị chính xác các ký tự đặc biệt, 
+          đặc biệt là <em>tiếng Việt có dấu</em> (như: á, á, ả, ã, ạ, đ...), tránh tình trạng 
+          lỗi phông chữ hiển thị thành các ký tự lạ gây khó đọc cho người dùng.
+        </p>
+      </section>
+
+      <div class="highlight">
+        <p id="thong-diep">Bấm vào nút bên dưới để xem một mẹo nhỏ về lập trình.</p>
+      </div>
+      
+      <button id="btn-click">Xem mẹo nhỏ</button>
+    </main>
+  </div>
+
+  <script>
+    const button = document.getElementById('btn-click');
+    const text = document.getElementById('thong-diep');
+
+    button.addEventListener('click', function() {
+      text.innerText = "Mẹo: Luôn kiểm tra kỹ các thẻ đóng và mở trong HTML để giao diện không bị vỡ nhé!";
+      text.style.color = "#2b8a3e";
+      button.style.display = "none"; // Ẩn nút sau khi bấm
+    });
+  </script>
+
+</body>
+</html>
